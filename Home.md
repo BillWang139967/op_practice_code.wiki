@@ -1,3 +1,3 @@
 ## 待添加
 
-* speedtest
+* [x] speedtest
